@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avelin — Long-Tail Solana Token Agent</title>
+<style>
+  :root { --bg:#0b0f14; --panel:#12181f; --line:#1f2937; --text:#e5e7eb; --muted:#9ca3af;
+          --green:#4bcc00; --buy:#22c55e; --watch:#eab308; --avoid:#ef4444; --exit:#f97316; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  header { padding:28px 24px 8px; max-width:1100px; margin:0 auto; }
+  h1 { margin:0; font-size:28px; } h1 .gecko { color:var(--green); }
+  .sub { color:var(--muted); margin-top:6px; max-width:760px; }
+  .attribution { display:inline-block; margin-top:10px; padding:3px 10px; border:1px solid var(--line);
+                 border-radius:999px; color:var(--muted); font-size:12px; }
+  main { max-width:1100px; margin:0 auto; padding:16px 24px 40px; }
+  .stats { display:flex; gap:12px; flex-wrap:wrap; margin:14px 0; }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 16px; min-width:130px; }
+  .stat b { font-size:22px; display:block; } .stat span { color:var(--muted); font-size:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; margin:12px 0; }
+  .card h3 { margin:0 0 4px; font-size:17px; }
+  .badge { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:700; color:#0b0f14; }
+  .BUY-WATCH { background:var(--buy); } .WATCH { background:var(--watch); }
+  .AVOID { background:var(--avoid); color:#fff; } .EXIT { background:var(--exit); }
+  .score { font-weight:700; } .muted { color:var(--muted); } .mono { font-family:ui-monospace, monospace; font-size:12px; }
+  .bars { display:flex; gap:14px; flex-wrap:wrap; color:var(--muted); font-size:12px; margin:6px 0; }
+  ul { margin:6px 0 0 18px; padding:0; } li { margin:2px 0; }
+  .flag { color:#fca5a5; } a { color:#93c5fd; }
+  table { width:100%; border-collapse:collapse; } td, th { padding:6px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  footer { max-width:1100px; margin:0 auto; padding:0 24px 32px; color:var(--muted); font-size:12px; }
+  button { background:var(--green); border:0; border-radius:8px; padding:8px 14px; font-weight:700; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Avelin <span class="gecko">·</span> Long-Tail Solana Token Agent</h1>
+  <p class="sub">An AI agent that monitors long-tail Solana tokens on live CoinGecko data, scores them on
+     momentum, liquidity, volume health and risk flags, and issues explainable
+     <b>BUY-WATCH / WATCH / AVOID / EXIT</b> decisions. It never trades — every signal is research, with reasons.</p>
+  <span class="attribution">Data by CoinGecko API</span>
+  <span class="attribution" id="meta">loading…</span>
+  <button onclick="load()">↻ Refresh</button>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+  <h2>Latest decisions</h2>
+  <div id="signals"></div>
+  <h2>Watchlist</h2>
+  <div class="card" id="watchlist"><span class="muted">—</span></div>
+  <div class="card" id="anchor"></div>
+</main>
+<footer>
+  Avelin — built for the Long Tail hackathon (CoinGecko API × Superteam), AI Agents track.
+  Report digests can be anchored on Solana devnet (Memo program) so decisions are tamper-evident.
+  Signals are not financial advice. Data by CoinGecko API.
+</footer>
+<script>
+const usd = v => v >= 1e6 ? '$' + (v/1e6).toFixed(2) + 'M' : v >= 1e3 ? '$' + (v/1e3).toFixed(1) + 'k' : '$' + (+v).toFixed(2);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function load() {
+  const r = await (await fetch('/api/latest')).json();
+  if (r.empty) { document.getElementById('signals').innerHTML = '<div class="card">' + esc(r.message) + '</div>'; return; }
+  document.getElementById('meta').textContent = 'Report ' + r.generatedAt + ' · API mode: ' + r.apiMode;
+  const st = r.stats;
+  document.getElementById('stats').innerHTML = [
+    [st.candidatesScored, 'tokens scored'], [st.buyWatch, 'BUY-WATCH'], [st.watch, 'WATCH'],
+    [st.avoid, 'AVOID'], [st.exit, 'EXIT'], [st.watchlistSize, 'on watchlist']
+  ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  document.getElementById('signals').innerHTML = r.signals.map(s => `
+    <div class="card">
+      <h3><span class="badge ${s.decision}">${s.decision}</span> ${esc(s.symbol)}
+        <span class="score">· score ${s.score}/100</span></h3>
+      <div class="muted">${esc(s.name)} · ${esc(s.dex)} · price $${s.priceUsd} · FDV ${usd(s.fdvUsd)} ·
+        liquidity ${usd(s.reserveUsd)} · 24h vol ${usd(s.volume24hUsd)} ·
+        24h ${s.priceChange.h24 >= 0 ? '+' : ''}${(+s.priceChange.h24).toFixed(1)}%</div>
+      <div class="bars"><span>momentum ${s.components.momentum}</span><span>liquidity ${s.components.liquidity}</span>
+        <span>volume health ${s.components.volumeHealth}</span><span>risk penalty −${s.components.riskPenalty}</span></div>
+      <div class="mono muted">mint ${esc(s.mint)}</div>
+      <ul>
+        ${s.decisionReasons.map(x => `<li><b>Decision driver:</b> ${esc(x)}</li>`).join('')}
+        ${s.reasons.map(x => `<li>${esc(x)}</li>`).join('')}
+        ${s.flags.map(f => `<li class="flag">⚠ ${esc(f.flag)} (${esc(f.severity)}): ${esc(f.detail)}</li>`).join('')}
+      </ul>
+    </div>`).join('');
+  document.getElementById('watchlist').innerHTML = r.watchlist.length
+    ? '<table><tr><th>Token</th><th>Entry score</th><th>Peak</th><th>Last</th><th>Since</th><th>Mint</th></tr>' +
+      r.watchlist.map(w => `<tr><td><b>${esc(w.symbol)}</b></td><td>${w.scoreAtEntry}</td><td>${w.peakScore}</td><td>${w.lastScore}</td><td>${esc(w.addedAt)}</td><td class="mono">${esc(w.mint)}</td></tr>`).join('') + '</table>'
+    : '<span class="muted">Watchlist is empty — no BUY-WATCH decisions yet.</span>';
+  document.getElementById('anchor').innerHTML =
+    '<b>Report integrity</b><div class="mono muted">SHA-256 ' + esc(r.digest) + '</div>' +
+    (r.anchor && r.anchor.ok
+      ? `<div>Anchored on Solana devnet: <a href="${esc(r.anchor.explorer)}" target="_blank" rel="noopener">${esc(r.anchor.signature)}</a></div>`
+      : '<div class="muted">Not anchored this cycle' + (r.anchor ? ' — ' + esc(r.anchor.reason) : ' (run the agent with --memo)') + '.</div>');
+}
+load();
+</script>
+</body>
+</html>

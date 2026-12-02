@@ -1,0 +1,1493 @@
+{
+  "agent": "Avelin",
+  "generatedAt": "2026-12-02T03:40:54.318Z",
+  "dataSource": "CoinGecko API (Solana onchain: trending_pools, new_pools)",
+  "apiMode": "keyless",
+  "attribution": "Data by CoinGecko API",
+  "stats": {
+    "poolsFetched": 60,
+    "candidatesScored": 30,
+    "buyWatch": 15,
+    "watch": 1,
+    "avoid": 14,
+    "exit": 0,
+    "watchlistSize": 15
+  },
+  "signals": [
+    {
+      "symbol": "SI",
+      "name": "SI",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "pool": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "dex": "raydium",
+      "priceUsd": 0.014707239395822129,
+      "fdvUsd": 14622003.9266332,
+      "reserveUsd": 492229.0499,
+      "volume24hUsd": 1022142.27112567,
+      "priceChange": {
+        "m5": 0.158,
+        "m15": -0.465,
+        "h1": -5.261,
+        "h6": 3.245,
+        "h24": 50.41
+      },
+      "decision": "BUY-WATCH",
+      "score": 84,
+      "components": {
+        "momentum": 80,
+        "liquidity": 92,
+        "volumeHealth": 82,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +50.4% (CoinGecko pool data)",
+        "1h change -5.3% — momentum cooling",
+        "pool liquidity (reserve) $492.2k",
+        "FDV $14.62M is 30x pool liquidity — size positions accordingly",
+        "24h volume $1.02M = 2.1x liquidity — healthy turnover",
+        "balanced flow: 53% of 3,700 txns in 24h were buys",
+        "1,831 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "CLAUDIA",
+      "name": "CLAUDIA",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dex": "pumpswap",
+      "priceUsd": 0.014462040869327324,
+      "fdvUsd": 13623339.8965554,
+      "reserveUsd": 587337.6505,
+      "volume24hUsd": 9906876.27350638,
+      "priceChange": {
+        "m5": 0.037,
+        "m15": 0.016,
+        "h1": 1,
+        "h6": 4.16,
+        "h24": 93.532
+      },
+      "decision": "BUY-WATCH",
+      "score": 80,
+      "components": {
+        "momentum": 86,
+        "liquidity": 92,
+        "volumeHealth": 68,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +93.5% (CoinGecko pool data)",
+        "1h change +1.0% — no strong short-term confirmation",
+        "pool liquidity (reserve) $587.3k",
+        "FDV $13.62M is 23x pool liquidity — size positions accordingly",
+        "24h volume $9.91M = 16.9x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 56% of 76,694 txns in 24h were buys",
+        "17,876 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "baton",
+      "name": "baton",
+      "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+      "pool": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+      "dex": "pumpswap",
+      "priceUsd": 0.005059638454417348,
+      "fdvUsd": 4971905.19544792,
+      "reserveUsd": 361472.4968,
+      "volume24hUsd": 209687.944335219,
+      "priceChange": {
+        "m5": -1.382,
+        "m15": -0.247,
+        "h1": -3.138,
+        "h6": -6.952,
+        "h24": 6.836
+      },
+      "decision": "BUY-WATCH",
+      "score": 79,
+      "components": {
+        "momentum": 56,
+        "liquidity": 93,
+        "volumeHealth": 90,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +6.8% (CoinGecko pool data)",
+        "1h change -3.1% — momentum cooling",
+        "pool liquidity (reserve) $361.5k",
+        "FDV $4.97M is 13.8x pool liquidity — reasonable backing",
+        "24h volume $209.7k = 0.6x liquidity — healthy turnover",
+        "buy pressure: 65% of 1,228 txns in 24h were buys",
+        "556 unique traders in 24h"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "ANSEM",
+      "name": "ANSEM",
+      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "dex": "pumpswap",
+      "priceUsd": 0.018193421084737444,
+      "fdvUsd": 18145233.1293424,
+      "reserveUsd": 757008.6584,
+      "volume24hUsd": 742162.046279365,
+      "priceChange": {
+        "m5": 0,
+        "m15": -0.919,
+        "h1": -2.079,
+        "h6": -4.902,
+        "h24": 1.691
+      },
+      "decision": "BUY-WATCH",
+      "score": 78,
+      "components": {
+        "momentum": 62,
+        "liquidity": 92,
+        "volumeHealth": 82,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +1.7% (CoinGecko pool data)",
+        "1h change -2.1% — no strong short-term confirmation",
+        "pool liquidity (reserve) $757.0k",
+        "FDV $18.15M is 24x pool liquidity — size positions accordingly",
+        "24h volume $742.2k = 1.0x liquidity — healthy turnover",
+        "balanced flow: 48% of 5,376 txns in 24h were buys",
+        "1,537 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "CATE",
+      "name": "CATE",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "dex": "pumpswap",
+      "priceUsd": 0.020736270287449874,
+      "fdvUsd": 19992656.5771417,
+      "reserveUsd": 1422622.7231,
+      "volume24hUsd": 1602726.33759064,
+      "priceChange": {
+        "m5": -0.653,
+        "m15": -1.478,
+        "h1": -4.146,
+        "h6": -10.27,
+        "h24": 16.62
+      },
+      "decision": "BUY-WATCH",
+      "score": 77,
+      "components": {
+        "momentum": 56,
+        "liquidity": 100,
+        "volumeHealth": 82,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +16.6% (CoinGecko pool data)",
+        "1h change -4.1% — momentum cooling",
+        "pool liquidity (reserve) $1.42M",
+        "FDV $19.99M is 14.1x pool liquidity — reasonable backing",
+        "24h volume $1.60M = 1.1x liquidity — healthy turnover",
+        "balanced flow: 54% of 12,841 txns in 24h were buys",
+        "4,111 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "DCTY",
+      "name": "DCTY",
+      "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+      "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+      "dex": "pumpswap",
+      "priceUsd": 0.0010138593080079585,
+      "fdvUsd": 958701.597036781,
+      "reserveUsd": 163683.9883,
+      "volume24hUsd": 235301.167835895,
+      "priceChange": {
+        "m5": -2.669,
+        "m15": -1.521,
+        "h1": 4.793,
+        "h6": 17.475,
+        "h24": 2.983
+      },
+      "decision": "BUY-WATCH",
+      "score": 76,
+      "components": {
+        "momentum": 68,
+        "liquidity": 76,
+        "volumeHealth": 82,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +3.0% (CoinGecko pool data)",
+        "1h change +4.8% — momentum still advancing",
+        "pool liquidity (reserve) $163.7k",
+        "FDV $958.7k is 5.9x pool liquidity — reasonable backing",
+        "24h volume $235.3k = 1.4x liquidity — healthy turnover",
+        "balanced flow: 47% of 3,662 txns in 24h were buys",
+        "1,098 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "mihao",
+      "name": "mihao",
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "dex": "pumpswap",
+      "priceUsd": 0.004766740453571992,
+      "fdvUsd": 4484529.73062059,
+      "reserveUsd": 280649.9264,
+      "volume24hUsd": 969682.425712197,
+      "priceChange": {
+        "m5": -0.867,
+        "m15": -3.198,
+        "h1": -3.888,
+        "h6": -13.753,
+        "h24": -5.328
+      },
+      "decision": "BUY-WATCH",
+      "score": 73,
+      "components": {
+        "momentum": 36,
+        "liquidity": 87,
+        "volumeHealth": 96,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -5.3% (CoinGecko pool data)",
+        "1h change -3.9% — momentum cooling",
+        "pool liquidity (reserve) $280.6k",
+        "FDV $4.48M is 16.0x pool liquidity — reasonable backing",
+        "24h volume $969.7k = 3.5x liquidity — healthy turnover",
+        "buy pressure: 64% of 12,268 txns in 24h were buys",
+        "4,063 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "FLOAT",
+      "name": "FLOAT",
+      "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+      "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+      "dex": "raydium",
+      "priceUsd": 0.002603458520535492,
+      "fdvUsd": 2152801.94723792,
+      "reserveUsd": 282667.5359,
+      "volume24hUsd": 169111.902073832,
+      "priceChange": {
+        "m5": 1.846,
+        "m15": 6.624,
+        "h1": 5.754,
+        "h6": 1.119,
+        "h24": -9.108
+      },
+      "decision": "BUY-WATCH",
+      "score": 69,
+      "components": {
+        "momentum": 48,
+        "liquidity": 88,
+        "volumeHealth": 76,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -9.1% (CoinGecko pool data)",
+        "1h change +5.8% — momentum still advancing",
+        "pool liquidity (reserve) $282.7k",
+        "FDV $2.15M is 7.6x pool liquidity — reasonable backing",
+        "24h volume $169.1k = 0.6x liquidity — healthy turnover",
+        "balanced flow: 54% of 894 txns in 24h were buys",
+        "419 unique traders in 24h"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "dex": "meteora",
+      "priceUsd": 0.04074080382853174,
+      "fdvUsd": 31050175.4831042,
+      "reserveUsd": 404172.7473,
+      "volume24hUsd": 6726960.08863348,
+      "priceChange": {
+        "m5": -0.338,
+        "m15": 0.022,
+        "h1": -2.145,
+        "h6": -0.338,
+        "h24": 17.323
+      },
+      "decision": "BUY-WATCH",
+      "score": 68,
+      "components": {
+        "momentum": 62,
+        "liquidity": 77,
+        "volumeHealth": 68,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +17.3% (CoinGecko pool data)",
+        "1h change -2.1% — no strong short-term confirmation",
+        "pool liquidity (reserve) $404.2k",
+        "FDV $31.05M is 77x pool liquidity — thin book, exits will slip hard",
+        "24h volume $6.73M = 16.6x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 48% of 87,196 txns in 24h were buys",
+        "19,383 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "SPCX",
+      "name": "SPCX",
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "dex": "raydium-clmm",
+      "priceUsd": 135.44176909566718,
+      "fdvUsd": 14659442.8626237,
+      "reserveUsd": 2421449.6465,
+      "volume24hUsd": 4513403.84089309,
+      "priceChange": {
+        "m5": -0.111,
+        "m15": 0,
+        "h1": 0.306,
+        "h6": -0.8,
+        "h24": -2.266
+      },
+      "decision": "BUY-WATCH",
+      "score": 67,
+      "components": {
+        "momentum": 42,
+        "liquidity": 100,
+        "volumeHealth": 82,
+        "riskPenalty": 6
+      },
+      "reasons": [
+        "24h price change -2.3% (CoinGecko pool data)",
+        "1h change +0.3% — no strong short-term confirmation",
+        "pool liquidity (reserve) $2.42M",
+        "FDV $14.66M is 6.1x pool liquidity — reasonable backing",
+        "24h volume $4.51M = 1.9x liquidity — healthy turnover",
+        "balanced flow: 48% of 45,043 txns in 24h were buys",
+        "11,440 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "SELL_PRESSURE_1H",
+          "severity": "medium",
+          "detail": "94% of last-hour txns were sells"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "JOB",
+      "name": "JOB",
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "dex": "pumpswap",
+      "priceUsd": 0.003723471409041719,
+      "fdvUsd": 3627236.6287051,
+      "reserveUsd": 220051.5244,
+      "volume24hUsd": 1887333.60965602,
+      "priceChange": {
+        "m5": -0.686,
+        "m15": -1.453,
+        "h1": -4.18,
+        "h6": -9.407,
+        "h24": 12.276
+      },
+      "decision": "BUY-WATCH",
+      "score": 67,
+      "components": {
+        "momentum": 56,
+        "liquidity": 82,
+        "volumeHealth": 68,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +12.3% (CoinGecko pool data)",
+        "1h change -4.2% — momentum cooling",
+        "pool liquidity (reserve) $220.1k",
+        "FDV $3.63M is 16.5x pool liquidity — reasonable backing",
+        "24h volume $1.89M = 8.6x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 51% of 22,068 txns in 24h were buys",
+        "1,627 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "TROLL",
+      "name": "TROLL",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "pool": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "dex": "pumpswap",
+      "priceUsd": 0.022442270698868557,
+      "fdvUsd": 22414052.2357098,
+      "reserveUsd": 1883903.2703,
+      "volume24hUsd": 402293.992530225,
+      "priceChange": {
+        "m5": 0.635,
+        "m15": 1.249,
+        "h1": -7.521,
+        "h6": -11.271,
+        "h24": -9.52
+      },
+      "decision": "BUY-WATCH",
+      "score": 66,
+      "components": {
+        "momentum": 36,
+        "liquidity": 100,
+        "volumeHealth": 72,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -9.5% (CoinGecko pool data)",
+        "1h change -7.5% — momentum cooling",
+        "pool liquidity (reserve) $1.88M",
+        "FDV $22.41M is 11.9x pool liquidity — reasonable backing",
+        "24h volume $402.3k = 0.21x liquidity — modest activity",
+        "buy pressure: 65% of 1,637 txns in 24h were buys",
+        "710 unique traders in 24h"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "Pois",
+      "name": "Pois",
+      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "dex": "pumpswap",
+      "priceUsd": 0.0008377505305318642,
+      "fdvUsd": 836400.899298181,
+      "reserveUsd": 81839.5505,
+      "volume24hUsd": 677608.018901494,
+      "priceChange": {
+        "m5": -0.355,
+        "m15": 1.781,
+        "h1": -0.12,
+        "h6": -6.354,
+        "h24": 8.215
+      },
+      "decision": "BUY-WATCH",
+      "score": 64,
+      "components": {
+        "momentum": 62,
+        "liquidity": 61,
+        "volumeHealth": 68,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change +8.2% (CoinGecko pool data)",
+        "1h change -0.1% — no strong short-term confirmation",
+        "pool liquidity (reserve) $81.8k",
+        "FDV $836.4k is 10.2x pool liquidity — reasonable backing",
+        "24h volume $677.6k = 8.3x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 52% of 11,242 txns in 24h were buys",
+        "4,784 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "HYPE",
+      "name": "HYPE",
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "pool": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+      "dex": "meteora",
+      "priceUsd": 66.5408178096944,
+      "fdvUsd": 44459389.6831719,
+      "reserveUsd": 725513.8885,
+      "volume24hUsd": 5985071.64089512,
+      "priceChange": {
+        "m5": 0.188,
+        "m15": -0.094,
+        "h1": -1.082,
+        "h6": -2.617,
+        "h24": -3.712
+      },
+      "decision": "BUY-WATCH",
+      "score": 62,
+      "components": {
+        "momentum": 42,
+        "liquidity": 82,
+        "volumeHealth": 68,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -3.7% (CoinGecko pool data)",
+        "1h change -1.1% — no strong short-term confirmation",
+        "pool liquidity (reserve) $725.5k",
+        "FDV $44.46M is 61x pool liquidity — thin book, exits will slip hard",
+        "24h volume $5.99M = 8.2x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 53% of 16,704 txns in 24h were buys",
+        "1,971 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "FIONA",
+      "name": "FIONA",
+      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "dex": "pumpswap",
+      "priceUsd": 0.0003276628439963699,
+      "fdvUsd": 322414.928109341,
+      "reserveUsd": 67131.5114,
+      "volume24hUsd": 236136.817220894,
+      "priceChange": {
+        "m5": 0.984,
+        "m15": -2.471,
+        "h1": 0.84,
+        "h6": 13.196,
+        "h24": -14.348
+      },
+      "decision": "BUY-WATCH",
+      "score": 62,
+      "components": {
+        "momentum": 42,
+        "liquidity": 56,
+        "volumeHealth": 82,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -14.3% (CoinGecko pool data)",
+        "1h change +0.8% — no strong short-term confirmation",
+        "pool liquidity (reserve) $67.1k",
+        "FDV $322.4k is 4.8x pool liquidity — reasonable backing",
+        "24h volume $236.1k = 3.5x liquidity — healthy turnover",
+        "balanced flow: 53% of 4,372 txns in 24h were buys",
+        "1,662 unique traders in 24h — broad participation"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "SIDOOR",
+      "name": "SIDOOR",
+      "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+      "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
+      "dex": "meteora-damm-v2",
+      "priceUsd": 0.00047502846717160376,
+      "fdvUsd": 422668.502747317,
+      "reserveUsd": 51711.7497,
+      "volume24hUsd": 137393.355213486,
+      "priceChange": {
+        "m5": -0.215,
+        "m15": 2.512,
+        "h1": 10.654,
+        "h6": -7.867,
+        "h24": -30.327
+      },
+      "decision": "WATCH",
+      "score": 54,
+      "components": {
+        "momentum": 31,
+        "liquidity": 51,
+        "volumeHealth": 76,
+        "riskPenalty": 0
+      },
+      "reasons": [
+        "24h price change -30.3% (CoinGecko pool data)",
+        "1h change +10.7% — momentum still advancing",
+        "pool liquidity (reserve) $51.7k",
+        "FDV $422.7k is 8.2x pool liquidity — reasonable backing",
+        "24h volume $137.4k = 2.7x liquidity — healthy turnover",
+        "balanced flow: 51% of 1,998 txns in 24h were buys",
+        "917 unique traders in 24h"
+      ],
+      "flags": [],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "BRK.Bx",
+      "name": "BRK.Bx",
+      "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "pool": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "dex": "meteora",
+      "priceUsd": 564.8881670472346,
+      "fdvUsd": 18305148.4417959,
+      "reserveUsd": 288818.0025,
+      "volume24hUsd": 8632560.07832969,
+      "priceChange": {
+        "m5": -0.135,
+        "m15": -0.257,
+        "h1": -0.093,
+        "h6": -41.171,
+        "h24": -41.171
+      },
+      "decision": "AVOID",
+      "score": 40,
+      "components": {
+        "momentum": 25,
+        "liquidity": 70,
+        "volumeHealth": 50,
+        "riskPenalty": 6
+      },
+      "reasons": [
+        "24h price change -41.2% (CoinGecko pool data)",
+        "1h change -0.1% — no strong short-term confirmation",
+        "pool liquidity (reserve) $288.8k",
+        "FDV $18.31M is 63x pool liquidity — thin book, exits will slip hard",
+        "24h volume $8.63M = 29.9x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 50% of 126,841 txns in 24h were buys",
+        "18,193 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 30x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "BUFFETT",
+      "name": "BUFFETT",
+      "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "dex": "pumpswap",
+      "priceUsd": 0.0001482816746946546,
+      "fdvUsd": 149548.1115,
+      "reserveUsd": 39544.75,
+      "volume24hUsd": 5648415.86260523,
+      "priceChange": {
+        "m5": 2.014,
+        "m15": 56.808,
+        "h1": -47.639,
+        "h6": 58.186,
+        "h24": 58.186
+      },
+      "decision": "AVOID",
+      "score": 39,
+      "components": {
+        "momentum": 74,
+        "liquidity": 45,
+        "volumeHealth": 50,
+        "riskPenalty": 18
+      },
+      "reasons": [
+        "24h price change +58.2% (CoinGecko pool data)",
+        "1h change -47.6% — short-term reversal under way",
+        "pool liquidity (reserve) $39.5k",
+        "FDV $149.5k is 3.8x pool liquidity — reasonable backing",
+        "24h volume $5.65M = 142.8x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 55% of 79,388 txns in 24h were buys",
+        "17,327 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "POOL_NEW",
+          "severity": "medium",
+          "detail": "pool is 4.6h old — still in its first day"
+        },
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $39.5k is under $50k"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 143x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "DELIA",
+      "name": "DELIA",
+      "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+      "pool": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "dex": "pumpswap",
+      "priceUsd": 0.00013509511886581298,
+      "fdvUsd": 131837.396452588,
+      "reserveUsd": 28477.3693,
+      "volume24hUsd": 612008.208633741,
+      "priceChange": {
+        "m5": -0.469,
+        "m15": 9.947,
+        "h1": -9.124,
+        "h6": -18.126,
+        "h24": 291.306
+      },
+      "decision": "AVOID",
+      "score": 39,
+      "components": {
+        "momentum": 43,
+        "liquidity": 38,
+        "volumeHealth": 50,
+        "riskPenalty": 6
+      },
+      "reasons": [
+        "24h price change +291.3% (CoinGecko pool data)",
+        "1h change -9.1% — short-term reversal under way",
+        "pool liquidity (reserve) $28.5k",
+        "FDV $131.8k is 4.6x pool liquidity — reasonable backing",
+        "24h volume $612.0k = 21.5x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 58% of 11,682 txns in 24h were buys",
+        "3,501 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $28.5k is under $50k"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "BAG",
+      "name": "BAG",
+      "mint": "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4",
+      "pool": "7jL5GBvYPnYPw9iY2Tg3frr8T9K3r2iURNT64mEfaHhd",
+      "dex": "pumpswap",
+      "priceUsd": 0.00006431434089702367,
+      "fdvUsd": 63128.0024601452,
+      "reserveUsd": 18786.7198,
+      "volume24hUsd": 1070471.29076857,
+      "priceChange": {
+        "m5": 9.591,
+        "m15": 10.583,
+        "h1": 14.629,
+        "h6": -40.261,
+        "h24": 156.877
+      },
+      "decision": "AVOID",
+      "score": 37,
+      "components": {
+        "momentum": 80,
+        "liquidity": 29,
+        "volumeHealth": 50,
+        "riskPenalty": 18
+      },
+      "reasons": [
+        "24h price change +156.9% (CoinGecko pool data)",
+        "1h change +14.6% — momentum still advancing",
+        "pool liquidity (reserve) $18.8k",
+        "FDV $63.1k is 3.4x pool liquidity — reasonable backing",
+        "24h volume $1.07M = 57.0x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 56% of 24,683 txns in 24h were buys",
+        "6,595 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "POOL_NEW",
+          "severity": "medium",
+          "detail": "pool is 14.6h old — still in its first day"
+        },
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $18.8k is under $50k"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 57x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "Warren",
+      "name": "Warren",
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "dex": "raydium",
+      "priceUsd": 0.10842014894172383,
+      "fdvUsd": 2226974.6814,
+      "reserveUsd": 155766.1436,
+      "volume24hUsd": 4301776.42255244,
+      "priceChange": {
+        "m5": 1.881,
+        "m15": -26.364,
+        "h1": 111.194,
+        "h6": 8666.287,
+        "h24": 8666.287
+      },
+      "decision": "AVOID",
+      "score": 34,
+      "components": {
+        "momentum": 61,
+        "liquidity": 75,
+        "volumeHealth": 50,
+        "riskPenalty": 26
+      },
+      "reasons": [
+        "24h price change +8666.3% (CoinGecko pool data)",
+        "1h change +111.2% — momentum still advancing",
+        "pool liquidity (reserve) $155.8k",
+        "FDV $2.23M is 14.3x pool liquidity — reasonable backing",
+        "24h volume $4.30M = 27.6x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 57% of 64,746 txns in 24h were buys",
+        "17,260 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "POOL_NEW",
+          "severity": "medium",
+          "detail": "pool is 4.4h old — still in its first day"
+        },
+        {
+          "flag": "PARABOLIC",
+          "severity": "high",
+          "detail": "up +8666.3% in 24h — parabolic moves in long-tail tokens usually retrace violently"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 28x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "PUMPCHAN",
+      "name": "PUMPCHAN",
+      "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+      "dex": "pumpswap",
+      "priceUsd": 0.001172714455271506,
+      "fdvUsd": 1173648.7882261,
+      "reserveUsd": 86234.2656,
+      "volume24hUsd": 1060404.81339471,
+      "priceChange": {
+        "m5": -0.278,
+        "m15": 0.269,
+        "h1": -0.302,
+        "h6": -23.534,
+        "h24": -92.646
+      },
+      "decision": "AVOID",
+      "score": 29,
+      "components": {
+        "momentum": 2,
+        "liquidity": 62,
+        "volumeHealth": 68,
+        "riskPenalty": 14
+      },
+      "reasons": [
+        "24h price change -92.6% (CoinGecko pool data)",
+        "1h change -0.3% — no strong short-term confirmation",
+        "pool liquidity (reserve) $86.2k",
+        "FDV $1.17M is 13.6x pool liquidity — reasonable backing",
+        "24h volume $1.06M = 12.3x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 50% of 21,315 txns in 24h were buys",
+        "7,330 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -92.6% in 24h — catching a falling knife"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "BUFFETTCOIN",
+      "name": "BUFFETTCOIN",
+      "mint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "pool": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "dex": "pumpswap",
+      "priceUsd": 0.00003859031750649568,
+      "fdvUsd": 38183.0153557744,
+      "reserveUsd": 16604.1612,
+      "volume24hUsd": 4532185.81108844,
+      "priceChange": {
+        "m5": -5.8,
+        "m15": -1.07,
+        "h1": -31.096,
+        "h6": 32.641,
+        "h24": 32.641
+      },
+      "decision": "AVOID",
+      "score": 26,
+      "components": {
+        "momentum": 66,
+        "liquidity": 26,
+        "volumeHealth": 50,
+        "riskPenalty": 24
+      },
+      "reasons": [
+        "24h price change +32.6% (CoinGecko pool data)",
+        "1h change -31.1% — short-term reversal under way",
+        "pool liquidity (reserve) $16.6k",
+        "FDV $38.2k is 2.3x pool liquidity — reasonable backing",
+        "24h volume $4.53M = 273.0x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 54% of 77,059 txns in 24h were buys",
+        "15,366 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "POOL_NEW",
+          "severity": "medium",
+          "detail": "pool is 4.6h old — still in its first day"
+        },
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $16.6k is under $50k"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $38.2k — trivially manipulated by one wallet"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 273x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "JIMMY",
+      "name": "JIMMY",
+      "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "dex": "pumpswap",
+      "priceUsd": 0.00020932028657087094,
+      "fdvUsd": 195812.978917488,
+      "reserveUsd": 44457.1894,
+      "volume24hUsd": 425404.015129926,
+      "priceChange": {
+        "m5": 1.942,
+        "m15": -5.374,
+        "h1": -15.393,
+        "h6": -10.942,
+        "h24": -65.65
+      },
+      "decision": "AVOID",
+      "score": 19,
+      "components": {
+        "momentum": 0,
+        "liquidity": 47,
+        "volumeHealth": 68,
+        "riskPenalty": 20
+      },
+      "reasons": [
+        "24h price change -65.7% (CoinGecko pool data)",
+        "1h change -15.4% — short-term reversal under way",
+        "pool liquidity (reserve) $44.5k",
+        "FDV $195.8k is 4.4x pool liquidity — reasonable backing",
+        "24h volume $425.4k = 9.6x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 57% of 7,765 txns in 24h were buys",
+        "2,694 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $44.5k is under $50k"
+        },
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -65.7% in 24h — catching a falling knife"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "KRUSTY",
+      "name": "KRUSTY",
+      "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
+      "pool": "HnrZoTjToLpQnrMFQx7rmNYSPAr9v1LQsdYcgiJMBP4c",
+      "dex": "pumpswap",
+      "priceUsd": 0.00002382416449528818,
+      "fdvUsd": 23527.8605500797,
+      "reserveUsd": 11541.2808,
+      "volume24hUsd": 2503683.02259479,
+      "priceChange": {
+        "m5": 6.876,
+        "m15": 21.128,
+        "h1": 50.301,
+        "h6": 116.203,
+        "h24": -12.761
+      },
+      "decision": "AVOID",
+      "score": 17,
+      "components": {
+        "momentum": 48,
+        "liquidity": 18,
+        "volumeHealth": 50,
+        "riskPenalty": 24
+      },
+      "reasons": [
+        "24h price change -12.8% (CoinGecko pool data)",
+        "1h change +50.3% — momentum still advancing",
+        "pool liquidity (reserve) $11.5k",
+        "FDV $23.5k is 2.0x pool liquidity — reasonable backing",
+        "24h volume $2.50M = 216.9x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 55% of 58,348 txns in 24h were buys",
+        "11,770 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "POOL_NEW",
+          "severity": "medium",
+          "detail": "pool is 22.5h old — still in its first day"
+        },
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $11.5k is under $50k"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $23.5k — trivially manipulated by one wallet"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 217x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "XORA",
+      "name": "XORA",
+      "mint": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+      "pool": "4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju",
+      "dex": "pumpswap",
+      "priceUsd": 0.000009271360195552357,
+      "fdvUsd": 9233.6052006149,
+      "reserveUsd": 5826.5235,
+      "volume24hUsd": 113722.781237065,
+      "priceChange": {
+        "m5": 0,
+        "m15": 0,
+        "h1": -11.985,
+        "h6": -47.648,
+        "h24": -26.925
+      },
+      "decision": "AVOID",
+      "score": 10,
+      "components": {
+        "momentum": 13,
+        "liquidity": 3,
+        "volumeHealth": 62,
+        "riskPenalty": 20
+      },
+      "reasons": [
+        "24h price change -26.9% (CoinGecko pool data)",
+        "1h change -12.0% — short-term reversal under way",
+        "pool liquidity (reserve) $5.8k",
+        "FDV $9.2k is 1.6x pool liquidity — reasonable backing",
+        "24h volume $113.7k = 19.5x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 53% of 3,266 txns in 24h were buys",
+        "939 unique traders in 24h"
+      ],
+      "flags": [
+        {
+          "flag": "THIN_LIQUIDITY",
+          "severity": "high",
+          "detail": "liquidity $5.8k is under $10k — a single sell can crater the price"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $9.2k — trivially manipulated by one wallet"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "WINSTON",
+      "name": "WINSTON",
+      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+      "pool": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
+      "dex": "pumpswap",
+      "priceUsd": 0.000039379127818048026,
+      "fdvUsd": 38826.8810864282,
+      "reserveUsd": 16811.6355,
+      "volume24hUsd": 306869.575798171,
+      "priceChange": {
+        "m5": 2.101,
+        "m15": -1.315,
+        "h1": -6.749,
+        "h6": -27.584,
+        "h24": -74.892
+      },
+      "decision": "AVOID",
+      "score": 9,
+      "components": {
+        "momentum": 4,
+        "liquidity": 26,
+        "volumeHealth": 68,
+        "riskPenalty": 26
+      },
+      "reasons": [
+        "24h price change -74.9% (CoinGecko pool data)",
+        "1h change -6.7% — momentum cooling",
+        "pool liquidity (reserve) $16.8k",
+        "FDV $38.8k is 2.3x pool liquidity — reasonable backing",
+        "24h volume $306.9k = 18.3x liquidity — very hot, sustainable only while interest lasts",
+        "balanced flow: 53% of 8,232 txns in 24h were buys",
+        "2,950 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $16.8k is under $50k"
+        },
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -74.9% in 24h — catching a falling knife"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $38.8k — trivially manipulated by one wallet"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "INFINITE",
+      "name": "INFINITE",
+      "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "dex": "pumpswap",
+      "priceUsd": 0.00016016096789386235,
+      "fdvUsd": 158029.272424496,
+      "reserveUsd": 36086.3055,
+      "volume24hUsd": 1477163.13249043,
+      "priceChange": {
+        "m5": 2.742,
+        "m15": -5.712,
+        "h1": -10.521,
+        "h6": -63.591,
+        "h24": -66.078
+      },
+      "decision": "AVOID",
+      "score": 5,
+      "components": {
+        "momentum": 0,
+        "liquidity": 43,
+        "volumeHealth": 50,
+        "riskPenalty": 26
+      },
+      "reasons": [
+        "24h price change -66.1% (CoinGecko pool data)",
+        "1h change -10.5% — short-term reversal under way",
+        "pool liquidity (reserve) $36.1k",
+        "FDV $158.0k is 4.4x pool liquidity — reasonable backing",
+        "24h volume $1.48M = 40.9x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 56% of 31,178 txns in 24h were buys",
+        "9,899 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "LOW_LIQUIDITY",
+          "severity": "medium",
+          "detail": "liquidity $36.1k is under $50k"
+        },
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -66.1% in 24h — catching a falling knife"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 41x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "geeg",
+      "name": "geeg",
+      "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+      "pool": "AkoemBrSBXWPGMpPAaSBGuJQKxcuNhCcRGttmxpofykr",
+      "dex": "pumpswap",
+      "priceUsd": 0.000018060852581280633,
+      "fdvUsd": 18060.85258,
+      "reserveUsd": 9649.8563,
+      "volume24hUsd": 358948.960133333,
+      "priceChange": {
+        "m5": -2.841,
+        "m15": 2.582,
+        "h1": 38.352,
+        "h6": -80.563,
+        "h24": -66.656
+      },
+      "decision": "AVOID",
+      "score": 0,
+      "components": {
+        "momentum": 16,
+        "liquidity": 14,
+        "volumeHealth": 50,
+        "riskPenalty": 40
+      },
+      "reasons": [
+        "24h price change -66.7% (CoinGecko pool data)",
+        "1h change +38.4% — momentum still advancing",
+        "pool liquidity (reserve) $9.6k",
+        "FDV $18.1k is 1.9x pool liquidity — reasonable backing",
+        "24h volume $358.9k = 37.2x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 55% of 10,717 txns in 24h were buys",
+        "3,914 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "THIN_LIQUIDITY",
+          "severity": "high",
+          "detail": "liquidity $9.6k is under $10k — a single sell can crater the price"
+        },
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -66.7% in 24h — catching a falling knife"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $18.1k — trivially manipulated by one wallet"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 37x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    },
+    {
+      "symbol": "LMSM",
+      "name": "LMSM",
+      "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+      "pool": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
+      "dex": "pumpswap",
+      "priceUsd": 0.000009227806411187558,
+      "fdvUsd": 9198.7542338933,
+      "reserveUsd": 6454.3212,
+      "volume24hUsd": 304008.702214162,
+      "priceChange": {
+        "m5": -1.633,
+        "m15": 3.02,
+        "h1": -5.874,
+        "h6": -29.855,
+        "h24": -92.387
+      },
+      "decision": "AVOID",
+      "score": 0,
+      "components": {
+        "momentum": 0,
+        "liquidity": 5,
+        "volumeHealth": 50,
+        "riskPenalty": 40
+      },
+      "reasons": [
+        "24h price change -92.4% (CoinGecko pool data)",
+        "1h change -5.9% — momentum cooling",
+        "pool liquidity (reserve) $6.5k",
+        "FDV $9.2k is 1.4x pool liquidity — reasonable backing",
+        "24h volume $304.0k = 47.1x liquidity — extreme churn, wash-trading risk",
+        "balanced flow: 57% of 10,030 txns in 24h were buys",
+        "3,780 unique traders in 24h — broad participation"
+      ],
+      "flags": [
+        {
+          "flag": "THIN_LIQUIDITY",
+          "severity": "high",
+          "detail": "liquidity $6.5k is under $10k — a single sell can crater the price"
+        },
+        {
+          "flag": "DUMPING",
+          "severity": "high",
+          "detail": "down -92.4% in 24h — catching a falling knife"
+        },
+        {
+          "flag": "MICRO_FDV",
+          "severity": "medium",
+          "detail": "FDV only $9.2k — trivially manipulated by one wallet"
+        },
+        {
+          "flag": "EXTREME_TURNOVER",
+          "severity": "medium",
+          "detail": "24h volume is 47x liquidity — churn pattern consistent with wash trading"
+        }
+      ],
+      "decisionReasons": []
+    }
+  ],
+  "watchlist": [
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 82,
+      "peakScore": 82,
+      "priceAtEntry": 0.014444620489580964,
+      "lastScore": 80,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 68,
+      "peakScore": 68,
+      "priceAtEntry": 0.04043029129726386,
+      "lastScore": 68,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "symbol": "HYPE",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 62,
+      "peakScore": 62,
+      "priceAtEntry": 66.24254379168251,
+      "lastScore": 62,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 67,
+      "peakScore": 67,
+      "priceAtEntry": 135.59172497117228,
+      "lastScore": 67,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "symbol": "JOB",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 67,
+      "peakScore": 67,
+      "priceAtEntry": 0.0036697859966706666,
+      "lastScore": 67,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 77,
+      "peakScore": 77,
+      "priceAtEntry": 0.020768420585963742,
+      "lastScore": 77,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 84,
+      "peakScore": 84,
+      "priceAtEntry": 0.014707239395822129,
+      "lastScore": 84,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 73,
+      "peakScore": 73,
+      "priceAtEntry": 0.004769974924026682,
+      "lastScore": 73,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "symbol": "ANSEM",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 78,
+      "peakScore": 78,
+      "priceAtEntry": 0.018063878903024373,
+      "lastScore": 78,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "symbol": "Pois",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 64,
+      "peakScore": 64,
+      "priceAtEntry": 0.0008311409486279559,
+      "lastScore": 64,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 66,
+      "peakScore": 66,
+      "priceAtEntry": 0.022403986365354685,
+      "lastScore": 66,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "symbol": "FIONA",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 62,
+      "peakScore": 62,
+      "priceAtEntry": 0.0003276628439963699,
+      "lastScore": 62,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+      "symbol": "DCTY",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 76,
+      "peakScore": 76,
+      "priceAtEntry": 0.0010204450661479238,
+      "lastScore": 76,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+      "symbol": "baton",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 81,
+      "peakScore": 81,
+      "priceAtEntry": 0.004978440657580216,
+      "lastScore": 79,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    },
+    {
+      "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+      "symbol": "FLOAT",
+      "addedAt": "2026-12-02T03:38:42.058Z",
+      "scoreAtEntry": 67,
+      "peakScore": 69,
+      "priceAtEntry": 0.00244172414342635,
+      "lastScore": 69,
+      "lastSeen": "2026-12-02T03:40:54.318Z"
+    }
+  ],
+  "staleWatchlist": [],
+  "anchor": null,
+  "digest": "9cc45efa2d4980bb84f2bbd1ff2324a96e4124cdd544fc85c32178632d3a9564"
+}
