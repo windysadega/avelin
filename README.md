@@ -2,6 +2,9 @@
 
 **Long Tail hackathon (CoinGecko API × Superteam) · AI Agents track**
 
+Built by **Tatiana Nugraha** for Long Tail: A CoinGecko API × Superteam Hackathon on Solana
+(1–15 December 2026), AI Agents track.
+
 Avelin is an autonomous research agent that watches the long tail of Solana tokens — the
 thousands of small pools where most of the risk and most of the opportunity sit — and turns
 live CoinGecko data into explainable trading-watch decisions:
@@ -17,10 +20,10 @@ CoinGecko data — nothing is invented. Avelin never trades and never moves fund
 research and monitoring agent (the track FAQ explicitly welcomes those).
 
 ![Avelin dashboard](docs/screenshot-dashboard.png)
-_Screenshot placeholder — capture from the running dashboard (see "Screenshots" below)._
+_The live dashboard, captured 10 Dec 2026 from a Pro-mode (Analyst key) run — the same data as the committed sample report._
 
 ![Signals report](docs/screenshot-report.png)
-_Screenshot placeholder — or read the real thing: [`reports/sample-signals.md`](reports/sample-signals.md), generated from live data._
+_The signals report — or read the real thing: [`reports/sample-signals.md`](reports/sample-signals.md), generated from live data._
 
 ## Why this exists
 
@@ -122,10 +125,9 @@ SUBMISSION.md      pre-drafted Superteam Earn submission fields
 
 ## Screenshots
 
-The listing asks for 2–4 screenshots or GIFs in the README. Placeholders above point at
-`docs/screenshot-dashboard.png` and `docs/screenshot-report.png` — capture them from the
-running dashboard and a rendered report before submitting (takes two minutes while
-recording the demo video).
+Both screenshots above are real captures from 10 Dec 2026: the dashboard serving a live
+Pro-mode run (`npm run dashboard`), and the signals report generated from live CoinGecko
+data. A 91-second demo video walks through the same run.
 
 ## Provenance
 
